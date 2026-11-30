@@ -1,0 +1,41 @@
+{
+  "name": "mcp-clinical-trials-sponsor-pipeline",
+  "displayName": "Clinical Trials Sponsor Pipeline",
+  "version": "1.0.0",
+  "description": "MCP server for Clinical Trials Sponsor Pipeline: ClinicalTrials.gov trials by sponsor, condition, or drug.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com"
+  },
+  "homepage": "https://mambabuilt.com",
+  "repository": "https://github.com/mambalabsdev/mcp-clinical-trials-sponsor-pipeline",
+  "license": "MIT",
+  "category": "productivity",
+  "tags": [
+    "clinical-trials",
+    "clinicaltrials-gov",
+    "pharma",
+    "biotech",
+    "drug-pipeline",
+    "sponsor",
+    "nct",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "clinical-trials",
+    "clinicaltrials-gov",
+    "pharma",
+    "biotech",
+    "drug-pipeline",
+    "sponsor",
+    "nct",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "mcpServers": ".mcp.json"
+}

@@ -1,0 +1,37 @@
+{
+  "manifest_version": "0.3",
+  "name": "mcp-clinical-trials-sponsor-pipeline",
+  "version": "1.0.0",
+  "description": "MCP server for Clinical Trials Sponsor Pipeline: ClinicalTrials.gov trials by sponsor, condition, or drug.",
+  "author": {
+    "name": "Mamba Labs"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/mambalabsdev/mcp-clinical-trials-sponsor-pipeline",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mambalabsdev/mcp-clinical-trials-sponsor-pipeline"
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "build/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/build/index.js"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  },
+  "user_config": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API Token",
+      "description": "Apify API token for running the actor",
+      "sensitive": true,
+      "required": false
+    }
+  }
+}

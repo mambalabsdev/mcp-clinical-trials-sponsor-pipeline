@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-clinical-trials-sponsor-pipeline": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-clinical-trials-sponsor-pipeline"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
