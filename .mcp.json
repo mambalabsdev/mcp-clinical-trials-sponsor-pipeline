@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-clinical-trials-sponsor-pipeline"
+        "@mambalabsdev/mcp-clinical-trials-sponsor-pipeline@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
