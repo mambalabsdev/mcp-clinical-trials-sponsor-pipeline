@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Clinical Trials Sponsor Pipeline actor on Apify. A sponsor's clinical trial pipeline as rows.
 
+![Clinical Trials Sponsor Pipeline output sample](docs/screenshots/clinical-trials-sponsor-pipeline.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
