@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Clinical Trials Sponsor Pipeline actor on Apify
 
 ## What it does
 
-Takes sponsor names, conditions, or interventions and returns matching trials from the official ClinicalTrials.gov API, most recently updated first, with phase, status, enrollment, dates, and site countries.
+Takes sponsor names, conditions, or interventions and returns matching trials from the official ClinicalTrials.gov API, most recently updated first, with phase, status, enrollment, dates, site countries, and a readout window on every trial (`readout_window`: actual, overdue, within_6_months, within_12_months, or later, plus `days_to_primary_completion`).
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

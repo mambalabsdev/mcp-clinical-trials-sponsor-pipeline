@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Search clinical trials by sponsor",
     description:
-      "Search ClinicalTrials.gov for trials by sponsor or collaborator name, condition, or intervention, filtered by phase, recruitment status, start date, or last update date. Returns one row per trial, most recently updated first, with NCT ID, title, lead sponsor, collaborators, the searched sponsor's role, phase, status, enrollment, start and completion dates, site count and countries, and a link, plus a free summary row per search with the total match count.",
+      "Search ClinicalTrials.gov for trials by sponsor or collaborator name, condition, or intervention, filtered by phase, recruitment status, start date, or last update date. Returns one row per trial, most recently updated first, with NCT ID, title, lead sponsor, collaborators, the searched sponsor's role, phase, status, enrollment, start and completion dates, a readout window (actual, overdue, within 6 or 12 months, or later) with days to primary completion, site count and countries, and a link, plus a free summary row per search with the total match count.",
     annotations: {
       title: "Search clinical trials by sponsor",
       readOnlyHint: true,
