@@ -1,7 +1,7 @@
 {
   "name": "mamba-clinical-trials-sponsor-pipeline",
   "displayName": "Clinical Trials Sponsor Pipeline",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Clinical Trials Sponsor Pipeline: ClinicalTrials.gov trials by sponsor, condition, or drug.",
   "author": {
     "name": "Mamba Labs",
@@ -42,7 +42,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-clinical-trials-sponsor-pipeline@1.0.3"
+        "@mambalabsdev/mcp-clinical-trials-sponsor-pipeline@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"

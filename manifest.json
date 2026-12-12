@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.3",
   "name": "mcp-clinical-trials-sponsor-pipeline",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Clinical Trials Sponsor Pipeline: ClinicalTrials.gov trials by sponsor, condition, or drug.",
   "author": {
     "name": "Mamba Labs"
